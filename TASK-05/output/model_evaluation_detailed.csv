@@ -1,0 +1,4 @@
+Model,MAE,RMSE,R2_Score
+Linear_Regression,5812.68,7916.0,-1745.5702
+Random_Forest,399.18,442.65,-4.4613
+ARIMA,1034.5,1229.22,-41.1144

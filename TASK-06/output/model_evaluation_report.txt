@@ -1,0 +1,13 @@
+
+NETFLIX MODEL EVALUATION REPORT
+
+Total models evaluated: 4
+
+Best performing model: Decision Tree
+
+Accuracy: 0.9989
+Precision: 0.9963
+Recall: 1.0000
+F1 Score: 0.9981
+
+Model ranking is based on F1 Score.

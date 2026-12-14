@@ -1,0 +1,59 @@
+NETFLIX BUSINESS INSIGHTS REPORT
+========================================
+Total titles analyzed: 8790
+
+CONTENT TYPE ANALYSIS
+Movie: 6126 titles (69.69%)
+TV Show: 2664 titles (30.31%)
+Business insight: Movie is the most common content type.
+
+TOP 10 GENRES
+International Movies: 2752 titles
+Dramas: 2426 titles
+Comedies: 1674 titles
+International TV Shows: 1349 titles
+Documentaries: 869 titles
+Action & Adventure: 859 titles
+TV Dramas: 762 titles
+Independent Movies: 756 titles
+Children & Family Movies: 641 titles
+Romantic Movies: 616 titles
+Business insight: International Movies is the most represented genre.
+
+TOP 10 COUNTRIES
+United States: 3240 titles
+India: 1057 titles
+United Kingdom: 638 titles
+Pakistan: 421 titles
+Not Given: 287 titles
+Canada: 271 titles
+Japan: 259 titles
+South Korea: 214 titles
+France: 213 titles
+Spain: 182 titles
+Business insight: United States has the highest number of titles.
+
+RELEASE YEAR ANALYSIS
+Oldest release year: 1925
+Newest release year: 2021
+
+Content released in the most recent five release years:
+2017: 1030 titles
+2018: 1146 titles
+2019: 1030 titles
+2020: 953 titles
+2021: 592 titles
+Business insight: 2018 has the highest number of titles in this dataset.
+
+MOVIE DURATION ANALYSIS
+Average movie duration: 99.6 minutes
+Shortest movie: 3 minutes
+Longest movie: 312 minutes
+
+BUSINESS RECOMMENDATIONS
+1. Review the most represented genres when planning content acquisition.
+2. Analyze country-level content patterns to identify potential regional opportunities.
+3. Compare release-year trends with content addition dates before making future investment decisions.
+4. Use audience engagement and viewing data to validate these content patterns.
+
+Note: These are descriptive insights based on the available dataset. They do not measure actual viewership, profitability, or audience demand.
